@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SOPHIA · Ancient Philosophy Study</title>
+<meta name="claude:search" content="A bilingual English and Arabic study website on ancient philosophy, from the Presocratics through Socrates, Plato, Aristotle and the Stoics to the Church Fathers, the Islamic world and medieval Europe. Readers follow 17 illustrated lessons with key ideas, quotations, diagrams and quizzes, plus a timeline, glossary of Greek terms, quotations wall, comparison table and a library of course PDFs. Deep blue and gold design with day and night modes and adjustable fonts.">
+<meta name="description" content="SOPHIA: a complete bilingual (English / Arabic) study of ancient philosophy from the Presocratics to the Stoics and their Christian heirs, with key ideas, quotations, quizzes, a timeline, a glossary and a library of the course books.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;600&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfaf6,#0d1117);--ink:light-dark(#1c1f26,#e9e6dd);--mute:light-dark(#5d6270,#a9adb8);
+--lapis:light-dark(#1f3c78,#9db8f2);--link:light-dark(#234a9a,#a9c2ff);--band:light-dark(#14264d,#0a1424);
+--gold:light-dark(#a87b1c,#e0b955);--panel:light-dark(#f1eee4,#161d29);--line:light-dark(#e0dacb,#2b3445);
+--hl:light-dark(#ffe9a8,#5b4710);--terra:light-dark(#a6452a,#f0a184);--olive:light-dark(#4f6b2e,#b6d38f);--plum:light-dark(#6b3a7a,#d7a8e6);
+--lh:1.8;--mw:74ch;--fs:18px;--hz:1}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font),Georgia,"Times New Roman",serif;font-size:var(--fs);line-height:var(--lh);overflow-x:clip}
+a{color:var(--link)}
+h1,h2,h3,h4{font-family:var(--hfont),Georgia,serif;line-height:1.25;text-wrap:balance}
+#bar{position:fixed;top:0;inset-inline-start:0;height:3px;background:var(--gold);width:0;z-index:3000}
+header{background:var(--band);color:#fff;padding:16px max(4vw,16px) 18px;border-bottom:3px solid var(--gold);position:relative;overflow:hidden}
+header:after{content:"";position:absolute;inset:auto 0 0 0;height:10px;background:repeating-linear-gradient(90deg,transparent 0 6px,rgba(224,185,85,.35) 6px 8px,transparent 8px 14px);opacity:.6}
+.top{max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:center}
+header h1{margin:0;font-size:calc(clamp(26px,3.6vw,40px)*var(--hz));font-weight:700;letter-spacing:.04em;font-family:"Cormorant Garamond",var(--hfont),serif}
+html[lang=ar] header h1{font-family:"Reem Kufi",serif;letter-spacing:0}
+header h1 a{color:#fff;text-decoration:none}
+header h1 small{font-size:.5em;color:var(--gold);font-weight:600;margin-inline-start:10px;letter-spacing:.02em}
+header p{margin:2px 0 0;color:#d9e1f2;font-size:15px;line-height:1.5}
+.tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end;position:relative}
+.hbtn{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);white-space:nowrap;font-weight:700}
+.hbtn:hover{border-color:var(--gold)}
+.hbtn:disabled{opacity:.35;cursor:default}
+.hbtn.lg{background:var(--gold);color:#14264d;border-color:var(--gold)}
+.sbox{position:relative;max-width:1320px;margin:12px auto 0}
+.sbox input{width:100%;font:inherit;font-size:16px;padding-block:10px;padding-inline:44px 14px;border-radius:12px;border:2px solid transparent;background:rgba(255,255,255,.95);color:#1c1f26;min-height:46px}
+.sbox input:focus{outline:none;border-color:var(--gold)}
+.sbox svg{position:absolute;inset-inline-start:14px;top:13px;width:20px;height:20px;stroke:#5d6270}
+button{font:inherit;font-size:15px;min-height:44px;min-width:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;padding:0 14px}
+button:hover{border-color:var(--lapis)}
+button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 max(4vw,16px);display:grid;grid-template-columns:280px minmax(0,1fr);gap:40px}
+nav{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:20px 0 40px;scrollbar-width:thin}
+nav h4{margin:18px 0 4px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-family:Inter,var(--font),sans-serif;color:var(--gold);font-weight:700}
+html[lang=ar] nav h4{letter-spacing:0;font-size:15px;font-family:var(--font)}
+nav a{display:flex;gap:8px;align-items:baseline;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15.5px;line-height:1.45}
+nav a i{font-style:normal;color:var(--mute);min-width:1.6em;font-size:.9em}
+nav a .dn{margin-inline-start:auto;color:var(--olive);font-size:.85em}
+nav a:hover{background:var(--panel)}
+nav a.on{background:var(--lapis);color:var(--bg)}
+nav a.on i,nav a.on .dn{color:var(--bg)}
+nav a.tool{font-weight:600;color:var(--lapis)}
+nav a.tool.on{color:var(--bg)}
+.menu{display:none}
+main{padding:24px 0 70px}
+.crumb{color:var(--gold);font-size:14px;margin:0;font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-family:Inter,var(--font),sans-serif}
+html[lang=ar] .crumb{text-transform:none;letter-spacing:0;font-size:15px;font-family:var(--font)}
+main h2.title{font-size:calc(clamp(30px,4vw,46px)*var(--hz));margin:4px 0 6px;color:var(--lapis)}
+.sub{color:var(--mute);margin:0 0 14px;font-size:1.02em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.meta span{font-size:13.5px;padding:3px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--mute)}
+.doc{max-width:calc(var(--mw) + 320px)}
+.doc::after{content:"";display:table;clear:both}
+.doc h1{font-size:calc(27px*var(--hz));margin:38px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--gold);color:var(--lapis);clear:both}
+.doc h2{font-size:calc(21px*var(--hz));margin:26px 0 8px}
+.doc p,.doc li{max-width:var(--mw)}
+.doc ul,.doc ol{padding-inline-start:26px}
+.doc li{margin-block:5px}
+.doc blockquote{margin:16px 0;padding:10px 20px;border-inline-start:4px solid var(--gold);background:var(--panel);border-radius:0 12px 12px 0;max-width:var(--mw);font-family:var(--vfont),serif;font-size:1.07em;position:relative}
+html[dir=rtl] .doc blockquote{border-radius:12px 0 0 12px}
+.doc blockquote p{margin:6px 0}
+.doc p.src{font-size:.8em;color:var(--mute);margin:-8px 0 18px;max-width:var(--mw)}
+.doc p.src:before{content:"— "}
+.key{border-inline-start:5px solid var(--lapis);background:var(--panel);padding:10px 16px;border-radius:10px;font-weight:600;max-width:var(--mw)}
+.note{color:var(--mute);font-size:.92em}
+.box{max-width:var(--mw);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:18px 0;background:var(--panel);clear:both}
+.box .bt{display:block;font-family:var(--hfont),serif;font-weight:700;color:var(--lapis);font-size:1.06em;margin-bottom:4px}
+.box.fath{border-inline-start:5px solid var(--plum)}.box.fath .bt{color:var(--plum)}
+.box.serv{border-inline-start:5px solid var(--gold);background:light-dark(#fff9ec,#1d1a10)}.box.serv .bt{color:var(--gold)}
+.box.sum{border-inline-start:5px solid var(--olive);background:light-dark(#f3f8ec,#141b10)}.box.sum .bt{color:var(--olive)}
+.box.think{border-inline-start:5px solid var(--terra)}.box.think .bt{color:var(--terra)}
+.box ul,.box ol{margin:6px 0;padding-inline-start:22px}
+.who{display:flex;gap:16px;align-items:flex-start;max-width:var(--mw);margin:16px 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,var(--panel),transparent)}
+.med{flex:none;width:74px;height:74px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:38px;font-weight:700;color:#fff;background:radial-gradient(circle at 35% 30%,#3c63b0,var(--band) 70%);border:3px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.who b{display:block;font-family:var(--hfont),serif;font-size:1.2em;color:var(--lapis)}
+.who small{display:block;color:var(--gold);font-weight:600;font-size:.85em}
+.who p{margin:6px 0 0}
+.scroll{overflow-x:auto;margin:14px 0;clear:both}
+table{border-collapse:collapse;font-size:.93em;line-height:1.6}
+th,td{border:1px solid var(--line);padding:8px 12px;text-align:start;vertical-align:top}
+th{background:var(--panel);font-weight:700;color:var(--lapis)}
+.dg{max-width:min(var(--mw),100%);margin:18px 0;border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--panel)}
+.dg svg{width:100%;height:auto;display:block}
+.dg figcaption{font-size:.85em;color:var(--mute);text-align:center;margin-top:6px}
+.dg text{font-family:var(--font),Georgia,serif;fill:var(--ink)}
+.dg .t2{fill:var(--mute)}
+.dg .gold{fill:var(--gold)}.dg .lap{fill:var(--lapis)}
+.dg .bx{fill:var(--bg);stroke:var(--line);stroke-width:1.5}
+.dg .bxl{fill:var(--bg);stroke:var(--lapis);stroke-width:2}
+.dg .bxg{fill:var(--bg);stroke:var(--gold);stroke-width:2}
+.dg .ln{stroke:var(--mute);stroke-width:1.6;fill:none}
+.dg .lnl{stroke:var(--lapis);stroke-width:2;fill:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0;max-width:calc(var(--mw) + 120px)}
+.cards>div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--panel);border-top:4px solid var(--lapis)}
+.cards>div:nth-child(4n+2){border-top-color:var(--gold)}.cards>div:nth-child(4n+3){border-top-color:var(--terra)}.cards>div:nth-child(4n+4){border-top-color:var(--olive)}
+.cards b{display:block;font-family:var(--hfont),serif;font-size:1.08em;color:var(--lapis)}
+.cards small{display:block;color:var(--mute);font-size:.85em;line-height:1.5}
+.cards p{margin:6px 0 0;font-size:.95em}
+.gk{font-family:"EB Garamond",Georgia,serif;font-style:italic;color:var(--gold)}
+.rev{margin:30px 0 0;background:var(--panel);border-radius:14px;padding:4px 16px;clear:both;border-inline-start:5px solid var(--gold);max-width:var(--mw)}
+.rev summary{cursor:pointer;min-height:46px;display:flex;align-items:center;font-weight:700;color:var(--lapis)}
+.quiz{max-width:var(--mw);margin:26px 0;border:2px solid var(--lapis);border-radius:16px;padding:14px 18px;clear:both}
+.quiz .qh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.quiz .qh b{font-family:var(--hfont),serif;font-size:1.15em;color:var(--lapis)}
+.quiz .score{font-weight:700;color:var(--gold)}
+.qq{border-top:1px solid var(--line);padding:12px 0}.qq p.qt{margin:0 0 8px;font-weight:700}
+.qo{display:block;width:100%;text-align:start;margin:6px 0;color:var(--ink);line-height:1.55;padding:8px 14px}
+.qo:hover:not(:disabled){border-color:var(--lapis)}
+.qo.ok{border-color:#2e7d5b;background:light-dark(#e6f5ee,#143024)}.qo.no{border-color:#c0392b;background:light-dark(#fbe9e7,#3a1715)}
+.qo:disabled{cursor:default;opacity:1}
+.why{display:none;font-size:.92em;margin:6px 0 0;padding:8px 12px;border-radius:10px;background:var(--panel)}.qq.done .why{display:block}
+.donebar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:30px 0 0}
+.donebar .mk{background:var(--olive);color:var(--bg);border-color:var(--olive);font-weight:700}
+.donebar .mk.is{background:var(--bg);color:var(--olive)}
+.pn{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap;clear:both}
+.pn a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;max-width:48%;background:var(--panel)}
+.pn a:hover{border-color:var(--lapis)}
+.pn small{display:block;color:var(--mute)}
+.pn .nx{margin-inline-start:auto;text-align:end}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{from{background:var(--hl)}to{background:transparent}}
+mark{background:var(--hl);color:inherit;border-radius:3px;padding:0 2px}
+.lede{font-size:1.08em;max-width:72ch;margin:0 0 20px}
+.res{list-style:none;padding:0;margin:0}
+.res li{padding:12px 0;border-bottom:1px solid var(--line)}
+.res a{text-decoration:none;color:var(--ink);display:block}
+.res b{color:var(--lapis);font-weight:600;font-size:15px}
+.res p{margin:2px 0 0}
+.empty{color:var(--mute)}
+/* home */
+.hero{position:relative;border-radius:20px;overflow:hidden;min-height:320px;display:flex;align-items:flex-end;margin:0 0 22px;color:#fff;background:radial-gradient(ellipse at 80% 10%,#3b5ea8 0,transparent 55%),linear-gradient(160deg,#0f1f40,#1d3770 55%,#5a3d12)}
+.hero svg.temple{position:absolute;inset-inline-end:-10px;bottom:0;height:92%;opacity:.28}
+.hero div{position:relative;padding:28px 28px 24px;max-width:780px}
+.hero h2{margin:0 0 8px;font-size:calc(clamp(32px,4.6vw,54px)*var(--hz));line-height:1.1;color:#fff}
+.hero p{margin:0;font-family:var(--vfont),serif;font-size:1.15em;color:#e8ecf6}
+.hero small{display:block;color:var(--gold);margin-top:8px;font-size:15px}
+.prog{display:flex;align-items:center;gap:12px;margin:10px 0 0}
+.prog .pb{flex:1;max-width:320px;height:10px;background:rgba(255,255,255,.2);border-radius:99px;overflow:hidden}
+.prog .pb i{display:block;height:100%;background:var(--gold)}
+.ctas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:8px 0 26px}
+.cta{display:flex;gap:14px;align-items:center;background:var(--panel);border-radius:14px;padding:14px 16px;border-inline-start:5px solid var(--gold);text-decoration:none;color:var(--ink)}
+.cta:hover{border-color:var(--lapis)}
+.cta .ic{font-size:28px;color:var(--lapis);font-family:"Cormorant Garamond",serif;font-weight:700;width:34px;text-align:center}
+.cta b{font-size:18px;font-weight:600}
+.cta span{display:block;color:var(--mute);font-size:14.5px;line-height:1.45}
+.home h3{font-size:calc(23px*var(--hz));color:var(--lapis);margin:28px 0 8px;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.path{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.path a{display:flex;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.path a:hover{border-color:var(--lapis);background:var(--panel)}
+.path .ph{width:62px;height:62px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:700;color:#fff;background:radial-gradient(circle at 35% 30%,#3c63b0,var(--band) 70%);border:2px solid var(--gold)}
+.path b{display:block;line-height:1.35}
+.path small{color:var(--mute);font-size:13.5px;line-height:1.4;display:block}
+.path .ok{color:var(--olive);font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 16px}
+.chips button{border-radius:999px;min-height:38px;font-size:14.5px}
+.chips button.on{background:var(--lapis);color:var(--bg);border-color:var(--lapis)}
+/* quotes */
+.qwall{columns:300px;column-gap:16px}
+.qc{break-inside:avoid;margin:0 0 16px;border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:var(--panel);position:relative}
+.qc:before{content:"\201C";position:absolute;top:-6px;inset-inline-start:10px;font-size:64px;color:var(--gold);opacity:.35;font-family:Georgia,serif;line-height:1}
+.qc p{margin:8px 0 6px;font-family:var(--vfont),serif;font-size:1.04em}
+.qc b{color:var(--lapis);display:block}
+.qc small{color:var(--mute);font-size:.82em}
+.qc a{font-size:.85em}
+/* glossary */
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.gl>div{border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--panel)}
+.gl b{font-size:1.12em;color:var(--lapis);font-family:var(--hfont),serif}
+.gl .gr{font-family:"EB Garamond",serif;color:var(--gold);margin-inline-start:8px;font-size:1.05em}
+.gl p{margin:6px 0 0;font-size:.95em}
+/* timeline */
+.tlw{overflow-x:auto;border:1px solid var(--line);border-radius:16px;padding:12px;background:var(--panel);margin:14px 0}
+.tlg{position:relative;min-width:900px}
+.tlr{position:relative;height:30px;margin:3px 0}
+.tlr .bar{position:absolute;top:3px;height:24px;border-radius:8px;display:flex;align-items:center;padding:0 8px;font-size:13px;color:#fff;white-space:nowrap;text-decoration:none;overflow:visible}
+.tlr .bar span{position:relative;z-index:1;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.tlax{position:relative;height:26px;border-top:1px solid var(--line);margin-top:6px;font-size:12px;color:var(--mute)}
+.tlax span{position:absolute;top:2px;transform:translateX(-50%)}
+.k-pre{background:#a6452a}.k-cla{background:#1f3c78}.k-hel{background:#4f6b2e}.k-rom{background:#6b3a7a}.k-chr{background:#a87b1c}.k-oth{background:#5d6270}
+.lgd{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;margin:6px 0}
+.lgd i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-inline-end:6px}
+/* library */
+.libg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.book{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg);transition:transform .15s}
+.book:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(0,0,0,.12)}
+.book .cv{position:relative;height:170px;overflow:hidden;background:linear-gradient(135deg,var(--band),#3c63b0);border-bottom:3px solid var(--gold)}
+.book .cv img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:.92;background:#fff}
+.book .cv em{position:absolute;top:10px;inset-inline-start:10px;font-style:normal;font-size:12.5px;background:var(--band);color:#fff;padding:2px 10px;border-radius:999px;border:1px solid var(--gold)}
+.book .bd{padding:12px 16px;flex:1;display:flex;flex-direction:column;gap:6px}
+.book h3{margin:0;font-size:1.08em;color:var(--lapis)}
+.book small{color:var(--mute);font-size:13px}
+.book p{margin:0;font-size:14.5px;flex:1;line-height:1.55}
+.book .dl{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.book .dl a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14.5px;border:1px solid var(--lapis)}
+.book .dl a.pri{background:var(--lapis);color:var(--bg)}
+.links{columns:320px;column-gap:24px}
+.links div{break-inside:avoid;margin:0 0 12px}
+.links b{color:var(--gold)}
+.links a{display:block;font-size:14.5px;word-break:break-word;line-height:1.5}
+/* font panel */
+.fp{max-height:80vh;overflow:auto;position:absolute;z-index:1500;top:100%;inset-inline-end:0;margin-top:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;width:min(340px,calc(100vw - 32px));box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;line-height:1.6}
+.fp.open{display:block}
+.fp label{display:block;font-size:14.5px;margin:0 0 4px;color:var(--mute)}
+.fp select{width:100%;font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px;margin-bottom:10px}
+.fsz{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.fsz output{flex:1;text-align:center;font-weight:700}
+.fp fieldset{border:1px solid var(--line);border-radius:12px;padding:8px 10px 6px;margin:0 0 10px}
+.fp legend{font-weight:700;color:var(--lapis);padding:0 6px}
+.seg{display:flex;gap:6px;margin-bottom:6px}
+.seg button{flex:1;padding:0 6px}
+.seg button.on{background:var(--lapis);color:var(--bg);border-color:var(--lapis)}
+#totop{position:fixed;bottom:18px;inset-inline-end:18px;z-index:900;border-radius:50%;width:50px;height:50px;background:var(--lapis);color:var(--bg);border:0;font-size:22px;box-shadow:0 4px 14px rgba(0,0,0,.25);display:none}#totop.on{display:block}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding:18px max(4vw,16px);text-align:center}
+@media(max-width:960px){
+.wrap{grid-template-columns:minmax(0,1fr);gap:0}
+nav{display:none}
+.menu{display:block;margin-top:14px}
+.menu summary{cursor:pointer;min-height:46px;display:flex;align-items:center;padding:0 14px;border:1px solid var(--line);border-radius:10px;font-weight:600;background:var(--panel)}
+.menu nav{display:block;position:static;max-height:none;padding:6px 0 10px}
+.top{grid-template-columns:minmax(0,1fr)}.tools{justify-content:flex-start}}
+@media(max-width:600px){.pn a{max-width:100%;flex:1 1 100%}.hero{min-height:260px}.who{flex-direction:column}.hbtn{padding:0 10px}}
+@media print{header .tools,.sbox,nav,.menu,.pn,footer,.donebar,.quiz,#totop{display:none!important}.wrap{display:block}body{font-size:13px}.rev{display:block}}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}.book{transition:none}}
+html[dir=rtl] #hb,html[dir=rtl] #hf{transform:scaleX(-1)}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<header>
+ <div class="top">
+  <div><h1><a href="#home" id="brand">SOPHIA<small id="brs">Ancient Philosophy</small></a></h1><p id="tag"></p></div>
+  <div class="tools">
+   <button type="button" class="hbtn" id="hb">←</button><button type="button" class="hbtn" id="hf">→</button>
+   <button type="button" class="hbtn" id="th">🌓</button>
+   <button type="button" class="hbtn lg" id="lg"></button>
+   <button type="button" class="hbtn" id="fb" aria-expanded="false"></button>
+   <div class="fp" id="fp" role="dialog"></div>
+  </div>
+ </div>
+ <form class="sbox" id="sf" role="search"><input id="q" type="search" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></form>
+</header>
+<div class="wrap">
+ <nav id="nav"></nav>
+ <main id="main"><p class="empty">Loading…</p></main>
+</div>
+<button type="button" id="totop">↑</button>
+<footer id="foot"></footer>
+<script type="application/json" id="data">%%DATA%%</script>
+<script>
+(function(){
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const LK='sophia-lang',TK='sophia-theme',FK='sophia-font-v1',DK='sophia-done',QK='sophia-quiz-';
+let L='en';try{L=localStorage.getItem(LK)||'en'}catch(e){}
+const EN=()=>L==='en',T=(e,a)=>EN()?e:a,F=o=>o==null?'':(typeof o==='string'?o:(o[L]||o.en||''));
+const AD='٠١٢٣٤٥٦٧٨٩',num=n=>EN()?String(n):String(n).replace(/\d/g,d=>AD[d]);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const S=D.sections,G=D.groups;
+let DONE={};try{DONE=JSON.parse(localStorage.getItem(DK)||'{}')}catch(e){}
+const saveDone=()=>{try{localStorage.setItem(DK,JSON.stringify(DONE))}catch(e){}};
+const TOOLS=[['timeline','⧗','Timeline of the philosophers','الخط الزمني للفلاسفة'],['quotes','“','Quotations wall','جدار الأقوال'],['compare','⇄','The schools at a glance','المدارس في لمحة'],['glossary','Α','Glossary of Greek terms','معجم المصطلحات'],['library','📚','Library: the course books','المكتبة: كتب الدراسة'],['about','i','About this study','عن الدراسة']];
+/* ---------- nav ---------- */
+function navHtml(){let h='<a class="tool" href="#home"><i>⌂</i>'+T('Home','الرئيسية')+'</a>';
+ for(const g of G){h+='<h4>'+esc(F(g.t))+'</h4>';S.filter(s=>s.g===g.id).forEach(s=>{h+='<a href="#'+s.id+'"><i>'+esc(s.n||'')+'</i><span>'+esc(F(s.t))+'</span>'+(DONE[s.id]?'<span class="dn">✓</span>':'')+'</a>'})}
+ h+='<h4>'+T('Tools','أدوات الدراسة')+'</h4>'+TOOLS.map(t=>'<a class="tool" href="#'+t[0]+'"><i>'+t[1]+'</i><span>'+T(t[2],t[3])+'</span></a>').join('');return h}
+function navMark(){const h=location.hash||'#home';$$('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')===h))}
+/* ---------- pages ---------- */
+function pageHome(){
+ const n=S.filter(s=>DONE[s.id]).length,pc=Math.round(100*n/S.length);
+ let h='<div class="home"><div class="hero"><svg class="temple" viewBox="0 0 300 260" fill="#fff"><path d="M150 8 288 70H12z"/><rect x="12" y="74" width="276" height="12"/><g>'+[30,78,126,174,222,270].map(x=>'<rect x="'+(x-11)+'" y="92" width="22" height="140" rx="3"/>').join('')+'</g><rect x="4" y="236" width="292" height="12"/><rect x="0" y="248" width="300" height="12"/></svg><div><h2>'+T('The love of wisdom, from Thales to the Stoics','محبة الحكمة: من طاليس إلى الرواقيين')+'</h2><p>'+T('“The search for Truth and Wisdom with humility and love.”','«البحث عن الحق والحكمة باتضاع ومحبة».')+'</p><small>'+T('A complete study for servants · Ancient and Medieval Philosophy, St. Paul’s Institute for Ministry Studies, Cairo','دراسة كاملة للخدام · مادة «الفلسفة القديمة والوسيطة»، معهد القديس بولس لدراسات الخدمة، القاهرة')+'</small><div class="prog"><div class="pb"><i style="width:'+pc+'%"></i></div><span>'+num(n)+' / '+num(S.length)+T(' lessons read',' درسًا مقروءًا')+'</span></div></div></div>';
+ h+='<div class="ctas"><a class="cta" href="#'+(S.find(s=>!DONE[s.id])||S[0]).id+'"><span class="ic">▶</span><div><b>'+T(n?'Continue the study':'Start the study',n?'تابع الدراسة':'ابدأ الدراسة')+'</b><span>'+esc(F((S.find(s=>!DONE[s.id])||S[0]).t))+'</span></div></a><a class="cta" href="#timeline"><span class="ic">⧗</span><div><b>'+T('Timeline','الخط الزمني')+'</b><span>'+T('Who lived when, from 624 BC to AD 444','من عاش متى، من ٦٢٤ ق.م إلى ٤٤٤ م')+'</span></div></a><a class="cta" href="#quotes"><span class="ic">“</span><div><b>'+T('Quotations','الأقوال')+'</b><span>'+num(D.quotes.length)+T(' key sayings with sources',' قولًا مع مصادرها')+'</span></div></a><a class="cta" href="#library"><span class="ic">📚</span><div><b>'+T('Library','المكتبة')+'</b><span>'+num(D.lib.length)+T(' books and lecture notes to open and read',' كتابًا ومحاضرة للقراءة والتحميل')+'</span></div></a></div>';
+ for(const g of G){h+='<h3>'+esc(F(g.t))+'</h3><p class="note" style="margin:0 0 10px">'+esc(F(g.d))+'</p><div class="path">'+S.filter(s=>s.g===g.id).map(s=>'<a href="#'+s.id+'"><span class="ph">'+esc(s.m||'Σ')+'</span><span><b>'+esc(F(s.t))+(DONE[s.id]?' <span class="ok">✓</span>':'')+'</b><small>'+esc(F(s.s))+'</small></span></a>').join('')+'</div>'}
+ return h+'</div>'}
+function quizHtml(s){if(!s.quiz||!s.quiz.length)return'';
+ return '<div class="quiz" id="quiz" data-id="'+s.id+'"><div class="qh"><b>'+T('Check your understanding','اختبر فهمك')+'</b><span class="score"></span><button type="button" data-qr>'+T('Try again','أعد المحاولة')+'</button></div>'+s.quiz.map((q,i)=>'<div class="qq" data-qi="'+i+'"><p class="qt">'+num(i+1)+'. '+esc(F(q.q))+'</p>'+q.o[L].map((o,j)=>'<button type="button" class="qo" data-qo="'+j+'">'+esc(o)+'</button>').join('')+'<p class="why">'+esc(F(q.w))+'</p></div>').join('')+'</div>'}
+function QA(id){try{return JSON.parse(localStorage.getItem(QK+id)||'[]')}catch(e){return[]}}
+function quizSync(){const z=$('#quiz');if(!z)return;const s=S.find(x=>x.id===z.dataset.id),A=QA(s.id);let ok=0,done=0;
+ $$('#quiz .qq').forEach((d,i)=>{const a=A[i],q=s.quiz[i];d.classList.toggle('done',a!=null);[...d.querySelectorAll('.qo')].forEach((b,j)=>{b.disabled=a!=null;b.classList.toggle('ok',a!=null&&j===q.a);b.classList.toggle('no',a!=null&&j===a&&a!==q.a)});if(a!=null){done++;if(a===q.a)ok++}});
+ $('#quiz .score').textContent=done?num(ok)+' / '+num(s.quiz.length):''}
+function pageSection(s){const i=S.indexOf(s),p=S[i-1],n=S[i+1],g=G.find(x=>x.id===s.g);
+ let h='<p class="crumb">'+esc(F(g.t))+'</p><h2 class="title">'+esc(F(s.t))+'</h2><p class="sub">'+esc(F(s.s))+'</p><div class="meta">'+(s.lec?'<span>'+T('Course: ','المحاضرة: ')+esc(F(s.lec))+'</span>':'<span>'+T('Supplement to the course','إضافة مكمِّلة للمادة')+'</span>')+'<span>'+T('Reading time ≈ ','وقت القراءة ≈ ')+num(s.min)+T(' min',' دقيقة')+'</span></div>';
+ h+='<div class="doc" id="doc">'+F(s.html)+'</div>'+quizHtml(s);
+ h+='<div class="donebar"><button type="button" class="mk'+(DONE[s.id]?' is':'')+'" data-done="'+s.id+'">'+(DONE[s.id]?T('✓ Read · mark as unread','✓ تمت القراءة · إلغاء'):T('Mark this lesson as read','علِّم الدرس كمقروء'))+'</button></div>';
+ h+='<div class="pn">'+(p?'<a href="#'+p.id+'"><small>'+T('← Previous','→ السابق')+'</small>'+esc(F(p.t))+'</a>':'')+(n?'<a class="nx" href="#'+n.id+'"><small>'+T('Next →','التالي ←')+'</small>'+esc(F(n.t))+'</a>':'<a class="nx" href="#library"><small>'+T('Next →','التالي ←')+'</small>'+T('The library','المكتبة')+'</a>')+'</div>';return h}
+function pageQuotes(){const sc=[...new Set(D.quotes.map(q=>q.k))];const cur=window._qk||'all';
+ const lab={pre:T('Presocratics','ما قبل سقراط'),soc:T('Socrates','سقراط'),pla:T('Plato','أفلاطون'),ari:T('Aristotle','أرسطو'),hel:T('Cynics · Epicureans · Sceptics','الكلبيون · الأبيقوريون · الشكاك'),sto:T('Stoics','الرواقيون'),fat:T('Church Fathers','آباء الكنيسة'),neo:T('Plotinus','أفلوطين'),med:T('Middle Ages','العصور الوسطى')};
+ let h='<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('Quotations wall','جدار الأقوال')+'</h2><p class="lede">'+T('The sayings every student of ancient philosophy should know, each with its source. Tap a name to open its lesson.','الأقوال التي ينبغي أن يعرفها كل دارس للفلسفة القديمة، كل قول بمصدره. اضغط على الاسم لتفتح الدرس.')+'</p><div class="chips">'+['all',...sc].map(k=>'<button type="button" data-qk="'+k+'" class="'+(k===cur?'on':'')+'">'+(k==='all'?T('All','الكل'):lab[k]||k)+'</button>').join('')+'</div><div class="qwall">';
+ h+=D.quotes.filter(q=>cur==='all'||q.k===cur).map(q=>'<div class="qc"><b>'+esc(F(q.w))+'</b><p>'+esc(F(q.q))+'</p><small>'+esc(q.src)+'</small>'+(q.l?' · <a href="#'+q.l+'">'+T('lesson','الدرس')+'</a>':'')+'</div>').join('');return h+'</div>'}
+function pageGloss(){const it=[...D.gloss].sort((a,b)=>F(a.t).localeCompare(F(b.t),L));
+ return '<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('Glossary of Greek terms','معجم المصطلحات اليونانية')+'</h2><p class="lede">'+T('The Church Fathers wrote in this vocabulary. Knowing it opens their writings.','كتب آباء الكنيسة بهذه المفردات، ومعرفتها تفتح كتاباتهم أمامنا.')+'</p><div class="gl">'+it.map(g=>'<div><b>'+esc(F(g.t))+'</b><span class="gr">'+esc(g.gr)+'</span><p>'+esc(F(g.d))+'</p>'+(g.l?'<a href="#'+g.l+'" style="font-size:.85em">'+T('See the lesson','انظر الدرس')+'</a>':'')+'</div>').join('')+'</div>'}
+function pageCompare(){const C=D.compare;return '<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('The schools at a glance','المدارس الفلسفية في لمحة')+'</h2><p class="lede">'+T('The same big questions, answered by each school. Read across a row to compare.','الأسئلة الكبرى نفسها، وإجابة كل مدرسة عنها. اقرأ الصف أفقيًا لتقارن.')+'</p><div class="scroll"><table><tr>'+C.head[L].map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr>'+C.rows.map(r=>'<tr>'+r[L].map((x,i)=>i?'<td>'+esc(x)+'</td>':'<th>'+esc(x)+'</th>').join('')+'</tr>').join('')+'</table></div>'}
+function pageTimeline(){const Y0=-650,Y1=450,W=Y1-Y0,P=y=>((y-Y0)/W*100).toFixed(2)+'%';
+ const kl={pre:T('Presocratic','ما قبل سقراط'),cla:T('Classical Athens','أثينا الكلاسيكية'),hel:T('Hellenistic','الهلنستية'),rom:T('Roman','الرومانية'),chr:T('Christian','المسيحيون'),oth:T('Other traditions','تقاليد أخرى')};
+ let h='<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('Timeline of the philosophers','الخط الزمني للفلاسفة')+'</h2><p class="lede">'+T('Based on the course chart “Philosophers timeline”. Dates marked * are uncertain. Tap a bar to open the lesson. Scroll sideways on small screens.','مبني على جدول المادة «الخط الزمني للفلاسفة». التواريخ المعلَّمة بـ * غير مؤكدة. اضغط على الشريط لتفتح الدرس، ومرِّر أفقيًا على الشاشات الصغيرة.')+'</p><div class="lgd">'+Object.keys(kl).map(k=>'<span><i class="k-'+k+'"></i>'+kl[k]+'</span>').join('')+'</div><div class="tlw" dir="ltr"><div class="tlg">';
+ for(const p of D.tl){const lab=esc(F(p.n))+(p.u?'*':'')+' <small style="opacity:.85">('+(p.b<0?num(-p.b)+T(' BC',' ق.م'):num(p.b))+'–'+(p.d<0?num(-p.d)+T(' BC',' ق.م'):num(p.d)+T('',' م'))+')</small>';
+  h+='<div class="tlr"><'+(p.l?'a href="#'+p.l+'"':'span')+' class="bar k-'+p.k+'" style="left:'+P(p.b)+';width:'+((p.d-p.b)/W*100).toFixed(2)+'%" title="'+esc(F(p.x))+'"><span dir="auto">'+lab+'</span></'+(p.l?'a':'span')+'></div>'}
+ h+='<div class="tlax">';for(let y=-600;y<=400;y+=100)h+='<span style="left:'+P(y)+'">'+(y<0?num(-y)+T(' BC',' ق.م'):y===0?'0':num(y)+T(' AD',' م'))+'</span>';
+ return h+'</div></div></div>'+F(D.tlnote)}
+function pageLibrary(){const cur=window._lk||'all';const cats={lec:T('Lecture notes','المحاضرات'),hand:T('Handouts & readings','النصوص والقراءات'),art:T('Articles','مقالات'),ref:T('Reference','مراجع')};
+ let h='<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('Library: the course books','المكتبة: كتب الدراسة ومراجعها')+'</h2><p class="lede">'+T('Every file of the course, ready to open in your browser, where you can read, save or print it. The covers are the first page of each file.','كل ملفات الدراسة، جاهزة للفتح في المتصفح حيث يمكنك قراءتها أو حفظها أو طباعتها. الغلاف هو الصفحة الأولى من كل ملف.')+'</p><div class="chips">'+['all',...Object.keys(cats)].map(k=>'<button type="button" data-lk="'+k+'" class="'+(k===cur?'on':'')+'">'+(k==='all'?T('All','الكل')+' ('+num(D.lib.length)+')':cats[k])+'</button>').join('')+'</div><div class="libg">';
+ h+=D.lib.filter(b=>cur==='all'||b.c===cur).map(b=>'<div class="book"><div class="cv">'+(b.cov?'<img loading="lazy" src="'+b.cov+'" alt="">':'')+'<em>'+cats[b.c]+'</em></div><div class="bd"><h3>'+esc(F(b.t))+'</h3><small>'+(b.pg?num(b.pg)+T(' pages',' صفحة')+' · ':'')+esc(b.sz)+(b.l?' · <a href="#'+b.l+'">'+T('lesson','الدرس')+'</a>':'')+'</small><p>'+esc(F(b.d))+'</p><div class="dl"><a class="pri" href="'+b.f+'" target="_blank" rel="noopener">'+(b.f.endsWith('.pdf')?T('Open the PDF','افتح الملف'):T('Open the file','افتح الملف'))+'</a></div></div></div>').join('');
+ h+='</div><h3 style="margin-top:34px;color:var(--lapis)">'+T('Further reading on each lecture (online)','قراءات إضافية لكل محاضرة (على الإنترنت)')+'</h3><p class="note">'+T('From the course file “Links for further readings on each lec.”','من ملف المادة «روابط لقراءات إضافية لكل محاضرة».')+'</p><div class="links">'+D.links.map(x=>'<div><b>'+esc(F(x.t))+'</b>'+x.u.map(u=>'<a href="'+esc(u[0])+'" target="_blank" rel="noopener">'+esc(F(u[1]))+'</a>').join('')+'</div>').join('')+'</div>';return h}
+function pageAbout(){return '<p class="crumb">'+T('Tools','أدوات')+'</p><h2 class="title">'+T('About this study','عن هذه الدراسة')+'</h2><div class="doc">'+F(D.about)+'</div>'}
+/* ---------- search ---------- */
+let IX=null,HITS=[];const AR_N=s=>s.replace(/[\u064B-\u065F\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
+const norm=s=>AR_N(s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''));
+function blocks(root){return [...root.querySelectorAll('p,li,blockquote,h1,h2,td,th,.who')].filter(e=>!e.parentElement.closest('p,li,blockquote,td,th,.who'))}
+function buildIndex(){if(IX)return;const out=[],dp=new DOMParser();
+ for(const s of S){const doc=dp.parseFromString('<div>'+F(s.html)+'</div>','text/html');blocks(doc.body).forEach((e,k)=>{const x=e.textContent.replace(/\s+/g,' ').trim();if(x)out.push({h:'#'+s.id,k,b:F(s.t),t:x})})}
+ D.quotes.forEach(q=>out.push({h:'#quotes',b:T('Quotations','الأقوال'),t:F(q.w)+': '+F(q.q)+' ('+q.src+')'}));
+ D.gloss.forEach(g=>out.push({h:'#glossary',b:T('Glossary','المعجم'),t:F(g.t)+' ('+g.gr+'): '+F(g.d)}));
+ D.lib.forEach(b=>out.push({h:'#library',b:T('Library','المكتبة'),t:F(b.t)+': '+F(b.d)}));
+ out.forEach(o=>o.n=norm(o.t+' '+o.b));IX=out}
+function snip(x,ws){const n=norm(x);let p=-1;for(const w of ws){p=n.indexOf(w);if(p>=0)break}const st=Math.max(0,p-80),en=Math.min(x.length,st+260);let s=esc(x.slice(st,en));
+ for(const w of ws){if(w.length<2)continue;const re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig');s=s.replace(re,'<mark>$1</mark>')}return(st>0?'… ':'')+s+(en<x.length?' …':'')}
+function search(q){const ws=norm(q).split(/\s+/).filter(Boolean);if(!ws.length){render();return}buildIndex();HITS=IX.filter(x=>ws.every(w=>x.n.includes(w)));
+ $('#main').innerHTML='<p class="crumb">'+T('Search','بحث')+'</p><h2 class="title">“'+esc(q)+'”</h2><p class="lede">'+num(HITS.length)+T(' results',' نتيجة')+'</p>'+(HITS.length?'<ul class="res">'+HITS.slice(0,100).map((x,i)=>'<li><a href="'+x.h+'" data-hit="'+i+'"><b>'+esc(x.b)+'</b><p>'+snip(x.t,ws)+'</p></a></li>').join('')+'</ul>':'<p class="empty">'+T('No results. Try one word or a name, e.g. Logos, Heraclitus, soul.','لا توجد نتائج. جرّب كلمة واحدة أو اسمًا، مثل: لوجوس، هيراقليطس، النفس.')+'</p>');$$('nav a').forEach(a=>a.classList.remove('on'))}
+function jump(k){const d=$('#doc');if(!d)return;const b=blocks(d)[k];if(b){b.scrollIntoView({block:'center'});b.classList.add('flash')}}
+/* ---------- router ---------- */
+function render(){const h=(location.hash||'#home').slice(1);const s=S.find(x=>x.id===h);let html;
+ if(s)html=pageSection(s);else if(h==='quotes')html=pageQuotes();else if(h==='glossary')html=pageGloss();else if(h==='compare')html=pageCompare();else if(h==='timeline')html=pageTimeline();else if(h==='library')html=pageLibrary();else if(h==='about')html=pageAbout();else html=pageHome();
+ $('#main').innerHTML=html;quizSync();navMark();document.title=(s?F(s.t)+' · ':'')+T('SOPHIA · Ancient Philosophy Study','صوفيا · دراسة الفلسفة القديمة');det.open=false;bar()}
+/* back / forward */
+const NAV={s:[],i:-1,f:false};
+function navUpd(){$('#hb').disabled=NAV.i<=0;$('#hf').disabled=NAV.i>=NAV.s.length-1}
+function navTrack(){const h=location.hash||'#home';if(NAV.f){NAV.f=false;NAV.s[NAV.i]=h}else if(NAV.s[NAV.i]===h){}else if(NAV.i>0&&NAV.s[NAV.i-1]===h){NAV.i--}else if(NAV.s[NAV.i+1]===h){NAV.i++}else{NAV.s=NAV.s.slice(0,NAV.i+1);NAV.s.push(h);NAV.i++}navUpd()}
+/* ---------- theme ---------- */
+function themeApply(v){const r=document.documentElement;if(v)r.dataset.theme=v;else delete r.dataset.theme;$('#th').textContent=v==='dark'?'☾':v==='light'?'☀':'🌓';$('#th').title=T('Theme: ','الوضع: ')+(v==='dark'?T('night','ليلي'):v==='light'?T('day','نهاري'):T('automatic','تلقائي'))}
+/* ---------- text controls ---------- */
+const FDEF={en:{bf:'EB Garamond',hf:'Cormorant Garamond',vf:'EB Garamond'},ar:{bf:'Noto Naskh Arabic',hf:'Noto Naskh Arabic',vf:'Amiri'},bz:19,hz:100,lh:180,mw:74};
+let FS={};try{FS=JSON.parse(localStorage.getItem(FK)||'{}')}catch(e){}
+const fget=k=>(FS[L]&&FS[L][k])||FDEF[L][k],fnum=k=>FS[k]||FDEF[k];
+function fontPanel(){const list=EN()?[['EB Garamond','EB Garamond'],['Cormorant Garamond','Cormorant'],['Georgia','Georgia'],['Inter','Inter (sans)'],['Times New Roman','Times New Roman'],['Arial','Arial']]:[['Noto Naskh Arabic','نسخ'],['Amiri','أميري'],['Cairo','القاهرة'],['Tajawal','تجوال'],['Reem Kufi','كوفي'],['Tahoma','خط الجهاز']];
+ const opts=list.map(o=>'<option value="'+o[0]+'">'+esc(o[1])+'</option>').join('');
+ const fs=(k,lg,size)=>'<fieldset><legend>'+lg+'</legend><label for="'+k+'f">'+T('Font','نوع الخط')+'</label><select id="'+k+'f">'+opts+'</select>'+(size?'<label>'+T('Size','الحجم')+'</label><div class="fsz"><button type="button" data-k="'+k+'" data-d="-1" aria-label="'+T('Smaller','أصغر')+'">A−</button><output id="'+k+'o"></output><button type="button" data-k="'+k+'" data-d="1" aria-label="'+T('Larger','أكبر')+'">A+</button></div>':'')+'</fieldset>';
+ $('#fp').innerHTML=fs('b',T('Body text','النصوص'),1)+fs('h',T('Headings','العناوين'),1)+fs('v',T('Quotations','الاقتباسات'),0)+'<fieldset><legend>'+T('Reading','القراءة')+'</legend><label>'+T('Line spacing','تباعد الأسطر')+'</label><div class="seg" data-seg="lh"><button type="button" data-v="155">'+T('Tight','متقارب')+'</button><button type="button" data-v="180">'+T('Normal','عادي')+'</button><button type="button" data-v="210">'+T('Wide','واسع')+'</button></div><label>'+T('Line width','عرض السطر')+'</label><div class="seg" data-seg="mw"><button type="button" data-v="60">'+T('Narrow','ضيق')+'</button><button type="button" data-v="74">'+T('Normal','عادي')+'</button><button type="button" data-v="100">'+T('Wide','عريض')+'</button></div></fieldset><button type="button" id="fr">'+T('Reset to default','رجوع للافتراضي')+'</button>';
+ ['b','h','v'].forEach(k=>$('#'+k+'f').addEventListener('change',e=>{FS[L]=FS[L]||{};FS[L][k+'f']=e.target.value;fontApply()}));
+ $$('#fp [data-k]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.k==='b')FS.bz=Math.min(32,Math.max(13,fnum('bz')+(+b.dataset.d)));else FS.hz=Math.min(170,Math.max(70,fnum('hz')+10*(+b.dataset.d)));fontApply()}));
+ $$('#fp .seg button').forEach(b=>b.addEventListener('click',()=>{FS[b.parentNode.dataset.seg]=+b.dataset.v;fontApply()}));
+ $('#fr').addEventListener('click',()=>{FS={};fontApply()});fontApply()}
+function fontApply(){const r=document.documentElement.style;r.setProperty('--font','"'+fget('bf')+'"');r.setProperty('--hfont','"'+fget('hf')+'"');r.setProperty('--vfont','"'+fget('vf')+'"');r.setProperty('--fs',fnum('bz')+'px');r.setProperty('--hz',fnum('hz')/100);r.setProperty('--lh',fnum('lh')/100);r.setProperty('--mw',fnum('mw')+'ch');
+ ['b','h','v'].forEach(k=>{const s=$('#'+k+'f');if(s)s.value=fget(k+'f')});if($('#bo'))$('#bo').textContent=num(fnum('bz'));if($('#ho'))$('#ho').textContent=num(fnum('hz'))+T('%','٪');
+ $$('#fp .seg').forEach(g=>[...g.children].forEach(b=>b.classList.toggle('on',+b.dataset.v===fnum(g.dataset.seg))));try{localStorage.setItem(FK,JSON.stringify(FS))}catch(e){}}
+/* ---------- language ---------- */
+const det=document.createElement('details');det.className='menu';$('#main').before(det);
+function langApply(){const r=document.documentElement;r.lang=L;r.dir=EN()?'ltr':'rtl';IX=null;
+ const nh=navHtml();$('#nav').innerHTML=nh;det.innerHTML='<summary>☰ '+T('All lessons and tools','كل الدروس والأدوات')+'</summary><nav>'+nh+'</nav>';
+ $('#brand').firstChild.nodeValue=T('SOPHIA','صوفيا');$('#brs').textContent=T('Ancient Philosophy','الفلسفة القديمة');
+ $('#tag').textContent=T('A study of ancient philosophy from the Presocratics to the Stoics, and how the Church Fathers received it','دراسة في الفلسفة القديمة من فلاسفة ما قبل سقراط إلى الرواقيين، وكيف استقبلها آباء الكنيسة');
+ $('#lg').textContent=EN()?'عربي':'English';$('#lg').title=EN()?'اقرأ الدراسة بالعربية':'Read the study in English';$('#lg').lang=EN()?'ar':'en';
+ $('#fb').textContent=T('Aa Text','Aa الخط');$('#fp').setAttribute('aria-label',T('Text controls','التحكم في النصوص'));
+ $('#q').placeholder=T('Search: Logos, Heraclitus, the Cave, soul, Epictetus…','ابحث: اللوجوس، هيراقليطس، الكهف، النفس، إبكتيتوس…');$('#q').setAttribute('aria-label',T('Search','بحث'));
+ $('#hb').title=T('Back','رجوع');$('#hb').setAttribute('aria-label',T('Go back','رجوع للصفحة السابقة'));$('#hf').title=T('Forward','تقدّم');$('#hf').setAttribute('aria-label',T('Go forward','تقدّم للصفحة التالية'));
+ $('#totop').title=T('To top','إلى أعلى');$('#totop').setAttribute('aria-label',T('Back to top','إلى أعلى الصفحة'));
+ $('#foot').innerHTML=T('SOPHIA · Ancient Philosophy Study · <a href="#about">About</a> · “Where I found truth, there I found God, who is Truth itself” (Augustine, Confessions 10.24)','صوفيا · دراسة الفلسفة القديمة · <a href="#about">عن الدراسة</a> · «حيث وجدتُ الحق، هناك وجدتُ الله، الحق ذاته» (أغسطينوس، الاعترافات ١٠: ٢٤)');
+ let tv=null;try{tv=localStorage.getItem(TK)}catch(e){}themeApply(tv);fontPanel()}
+/* ---------- events ---------- */
+function bar(){const h=document.documentElement.scrollHeight-innerHeight;$('#bar').style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%';$('#totop').classList.toggle('on',scrollY>600)}
+langApply();render();navTrack();
+addEventListener('hashchange',()=>{$('#q').value='';render();scrollTo(0,0);navTrack()});
+addEventListener('scroll',bar,{passive:true});
+let tm;$('#q').addEventListener('input',e=>{clearTimeout(tm);tm=setTimeout(()=>search(e.target.value),180)});
+$('#sf').addEventListener('submit',e=>{e.preventDefault();search($('#q').value)});
+$('#lg').addEventListener('click',()=>{L=EN()?'ar':'en';try{localStorage.setItem(LK,L)}catch(e){}langApply();const q=$('#q').value;if(q)search(q);else render()});
+$('#th').addEventListener('click',()=>{const c=document.documentElement.dataset.theme||'';const nx=c===''?'dark':c==='dark'?'light':'';try{nx?localStorage.setItem(TK,nx):localStorage.removeItem(TK)}catch(e){}themeApply(nx)});
+$('#hb').addEventListener('click',()=>{if(NAV.i>0){NAV.i--;NAV.f=true;navUpd();history.back()}});
+$('#hf').addEventListener('click',()=>{if(NAV.i<NAV.s.length-1){NAV.i++;NAV.f=true;navUpd();history.forward()}});
+$('#totop').addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+$('#fb').addEventListener('click',e=>{e.stopPropagation();const o=!$('#fp').classList.contains('open');$('#fp').classList.toggle('open',o);$('#fb').setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(!e.target.closest('#fp')&&e.target.id!=='fb'){$('#fp').classList.remove('open');$('#fb').setAttribute('aria-expanded','false')}
+ const hit=e.target.closest('[data-hit]');if(hit){e.preventDefault();const x=HITS[+hit.dataset.hit];$('#q').value='';if(location.hash===x.h){render()}else{history.pushState(null,'',x.h);render();navTrack()}scrollTo(0,0);if(x.k!==undefined)requestAnimationFrame(()=>jump(x.k));return}
+ if(e.target.closest('[data-print]')){try{print()}catch(x){}return}
+ const qo=e.target.closest('[data-qo]');if(qo){const d=qo.closest('.qq'),id=$('#quiz').dataset.id,A=QA(id);A[+d.dataset.qi]=+qo.dataset.qo;try{localStorage.setItem(QK+id,JSON.stringify(A))}catch(x){}quizSync();return}
+ if(e.target.closest('[data-qr]')){try{localStorage.setItem(QK+$('#quiz').dataset.id,'[]')}catch(x){}quizSync();return}
+ const dn=e.target.closest('[data-done]');if(dn){const id=dn.dataset.done;if(DONE[id])delete DONE[id];else DONE[id]=1;saveDone();const nh=navHtml();$('#nav').innerHTML=nh;det.querySelector('nav').innerHTML=nh;navMark();const y=scrollY;render();scrollTo(0,y);return}
+ const qk=e.target.closest('[data-qk]');if(qk){window._qk=qk.dataset.qk;render();return}
+ const lk=e.target.closest('[data-lk]');if(lk){window._lk=lk.dataset.lk;render();return}});
+addEventListener('keydown',e=>{if(e.key==='Escape'){$('#fp').classList.remove('open')}});
+})();
+</script>
+</body>
+</html>
