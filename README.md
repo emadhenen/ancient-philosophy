@@ -8,4 +8,4 @@ A bilingual (English / Arabic) study website on ancient philosophy, from the Pre
 
 Rebuild: edit the sources, then run `python3 src/build.py` (paths inside point to the build folder; adjust `B` as needed).
 
-Features: 17 lessons with quizzes, timeline, quotations wall, glossary, comparison table, library, search, Arabic tab, font controls, day/night mode, back/forward buttons.
+Features: 3 interactive pages (Enter the Cave, Talk with Socrates, Council of the Philosophers; content in `src/extras.py`), 17 lessons with quizzes, timeline, quotations wall, glossary, comparison table, library, search, Arabic tab, font controls, day/night mode, back/forward buttons.
